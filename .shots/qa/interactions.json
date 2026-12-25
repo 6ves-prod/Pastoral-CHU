@@ -1,0 +1,136 @@
+{
+  "viewports": [
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/evenements",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/formations",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/bibliographie",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/galerie",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/evenements",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/formations",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/bibliographie",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/galerie",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/evenements",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/formations",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/bibliographie",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/galerie",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/evenements",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/formations",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/bibliographie",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/galerie",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/evenements",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/formations",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/bibliographie",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/galerie",
+      "overflow": false
+    }
+  ],
+  "motion": [
+    {
+      "readingStart": 0.22,
+      "readingEnd": 1
+    }
+  ],
+  "errors": []
+}

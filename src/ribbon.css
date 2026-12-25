@@ -1,0 +1,138 @@
+.parole-ribbon {
+  --ribbon-photo-width: clamp(120px, 14.5vw, 220px);
+  padding: 30px 0 24px;
+  background: var(--paper);
+  color: var(--red);
+  overflow: clip;
+  isolation: isolate;
+}
+.ribbon-viewport {
+  overflow: hidden;
+  padding: 8px 0;
+}
+.ribbon-track,
+.ribbon-group {
+  display: flex;
+  width: max-content;
+  align-items: center;
+}
+.ribbon-track {
+  will-change: transform;
+}
+.ribbon-group {
+  flex: none;
+}
+.ribbon-phrase {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 0;
+}
+.ribbon-word {
+  font: 500 clamp(65px, 8vw, 124px)/1.12 var(--display);
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  flex: none;
+}
+.ribbon-italic {
+  font-style: italic;
+}
+.ribbon-separator {
+  font-size: clamp(30px, 4vw, 54px);
+  color: var(--gold);
+  margin-inline: 32px;
+}
+.ribbon-image {
+  position: relative;
+  flex: none;
+  display: block;
+  width: clamp(18px, 2.24vw, 35px);
+  height: clamp(68px, 7.7vw, 114px);
+  isolation: isolate;
+}
+.ribbon-shutter {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  translate: -50% 0;
+  height: 100%;
+  width: 0;
+  overflow: hidden;
+  background: var(--sand);
+}
+.ribbon-shutter img {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  width: var(--ribbon-photo-width);
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+.ribbon-caption {
+  padding: 14px var(--margin) 0;
+  color: var(--muted);
+}
+.ribbon-caption p {
+  font-size: 12px;
+}
+.parole-ribbon[data-motion="off"] .ribbon-viewport {
+  padding-inline: var(--margin);
+}
+.parole-ribbon[data-motion="off"] .ribbon-track {
+  width: 100%;
+  display: block;
+  transform: none !important;
+}
+.parole-ribbon[data-motion="off"] .ribbon-group {
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+.parole-ribbon[data-motion="off"] .ribbon-group + .ribbon-group {
+  display: none;
+}
+.parole-ribbon[data-motion="off"] .ribbon-phrase {
+  flex-wrap: wrap;
+  gap: 0;
+}
+.parole-ribbon[data-motion="off"] .ribbon-word {
+  font-size: clamp(36px, 4.5vw, 65px);
+}
+.parole-ribbon[data-motion="off"] .ribbon-image {
+  width: 0.3em;
+  height: 0;
+}
+.parole-ribbon[data-motion="off"] .ribbon-shutter {
+  display: none;
+}
+@media (max-width: 600px) {
+  .parole-ribbon {
+    --ribbon-photo-width: 126px;
+    padding-block: 22px 18px;
+  }
+  .ribbon-word {
+    font-size: 65px;
+  }
+  .ribbon-image {
+    height: 70px;
+    width: 18px;
+  }
+  .ribbon-separator {
+    font-size: 31px;
+    margin-inline: 22px;
+  }
+  .ribbon-caption {
+    padding-top: 9px;
+  }
+  .ribbon-caption p {
+    font-size: 11px;
+  }
+  .parole-ribbon[data-motion="off"] .ribbon-word {
+    font-size: 36px;
+  }
+  .parole-ribbon[data-motion="off"] .ribbon-separator {
+    display: none;
+  }
+}

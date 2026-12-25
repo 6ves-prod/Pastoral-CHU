@@ -1,0 +1,832 @@
+.events-page {
+  overflow: clip;
+}
+.events-page-heading {
+  text-align: center;
+  margin: 40px auto 80px;
+}
+.events-page-heading h1 {
+  font-size: clamp(70px, 9.4vw, 142px);
+  line-height: 0.92;
+  margin: 25px 0;
+}
+.events-page-heading > p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.event-triptych {
+  display: grid;
+  grid-template-columns: 1fr 1.18fr 1fr;
+  gap: 35px;
+  align-items: start;
+  margin-bottom: 65px;
+  padding-top: 70px;
+}
+.event-triptych .event-card-1 {
+  translate: 0 -60px;
+}
+.event-triptych .event-card-0 {
+  rotate: -2deg;
+}
+.event-triptych .event-card-2 {
+  rotate: 2deg;
+}
+.event-triptych .event-image {
+  aspect-ratio: 4/4.8;
+}
+.event-triptych .event-card-1 .event-image {
+  aspect-ratio: 4/4.9;
+}
+.event-triptych .event-card h3 {
+  font-size: 32px;
+}
+.agenda {
+  margin: 110px 0 0;
+}
+.agenda-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+.agenda-title h2 {
+  font-size: clamp(40px, 4.4vw, 65px);
+  margin-top: 20px;
+}
+.agenda-title select {
+  font-size: 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  padding: 12px;
+  min-width: 180px;
+}
+.agenda .result-count {
+  padding-top: 25px;
+}
+.agenda-row {
+  display: grid;
+  grid-template-columns: 95px 1.6fr 1fr 30px;
+  gap: 30px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding: 30px 0;
+}
+.agenda-row h3 {
+  margin-top: 8px;
+  font-size: 40px;
+  transition: translate 0.4s var(--ease);
+}
+.agenda-row .label {
+  font-size: 9px;
+  color: var(--muted);
+}
+.agenda-place {
+  font-size: 12px;
+  color: var(--red);
+  justify-self: end;
+}
+.agenda-place small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 7px;
+}
+.agenda-row > svg {
+  color: var(--red);
+  transition: translate 0.4s var(--ease);
+}
+.agenda-row:hover h3 {
+  translate: 5px;
+}
+.agenda-row:hover > svg {
+  translate: 4px -4px;
+}
+.event-invite {
+  background: var(--red);
+  color: var(--paper);
+  text-align: center;
+  padding-block: 95px;
+}
+.event-invite h2 {
+  color: var(--paper);
+  font-size: clamp(40px, 4.7vw, 70px);
+  margin: 30px auto;
+  max-width: 1000px;
+}
+.event-detail > .page-shell:first-of-type {
+  padding-bottom: 0;
+}
+.event-detail-hero {
+  position: relative;
+  min-height: 570px;
+  display: flex;
+  align-items: end;
+  padding: 60px var(--margin);
+  color: var(--paper);
+  overflow: hidden;
+}
+.event-detail-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-position: center 55%;
+}
+.event-detail-title {
+  position: relative;
+  max-width: 1000px;
+}
+.event-detail-title h1 {
+  color: var(--paper);
+  font-size: clamp(60px, 8vw, 120px);
+  margin: 22px 0 30px;
+}
+.event-date-line {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.event-date-line > strong {
+  font: 86px/0.9 var(--display);
+}
+.event-date-line > div {
+  font-size: 15px;
+}
+.event-date-line small {
+  display: block;
+  font-size: 11px;
+  margin-top: 8px;
+}
+.event-detail-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 100px;
+  margin: 90px 0 100px;
+}
+.event-detail-layout h2 {
+  font-size: 54px;
+  margin: 20px 0 30px;
+}
+.event-detail-layout .standfirst {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+.event-detail-layout > div > p:not(.standfirst) {
+  font-size: 14px;
+  color: var(--muted);
+}
+.program {
+  margin-top: 65px;
+}
+.program > div {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 25px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.program time {
+  color: var(--red);
+  font-size: 12px;
+}
+.registration-box {
+  background: var(--sand);
+  padding: 35px;
+  align-self: start;
+  position: sticky;
+  top: 30px;
+}
+.registration-box > .label {
+  font-size: 10px;
+}
+.registration-box dl {
+  margin: 25px 0;
+}
+.registration-box dl > div {
+  padding: 17px 0;
+  border-bottom: 1px solid #c7b7a2;
+}
+.registration-box dt {
+  font-size: 10px;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+.registration-box dd {
+  font-size: 13px;
+  color: var(--red);
+}
+.registration-box > .button {
+  width: 100%;
+  font-size: 12px;
+  gap: 15px;
+}
+.registration-box > .text-link {
+  font-size: 11px;
+  gap: 15px;
+  margin: 10px 0 25px;
+}
+.registration-box .demo-note {
+  font-size: 10px;
+  margin-top: 24px;
+}
+.calendar-note {
+  font-size: 10px;
+  color: var(--muted);
+  margin: 15px 0;
+}
+.other-events h2 {
+  font-size: 55px;
+  margin-bottom: 65px;
+}
+.other-events-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 950px;
+}
+.other-events-grid .event-image {
+  aspect-ratio: 4/3;
+}
+.other-events-grid .event-card-1 {
+  translate: 0 30px;
+}
+.training-intro {
+  background: var(--red);
+  color: var(--paper);
+}
+.training-intro .page-shell {
+  padding-bottom: 70px;
+}
+.training-intro .breadcrumb,
+.training-intro .breadcrumb > span:last-child {
+  color: #ead4c9;
+}
+.training-title {
+  padding-top: 40px;
+}
+.training-title h1 {
+  color: var(--paper);
+  font-size: clamp(62px, 8.4vw, 128px);
+  line-height: 0.94;
+  margin: 25px 0 40px;
+}
+.training-title > div {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  justify-content: flex-end;
+}
+.training-title p {
+  font-size: 13px;
+  color: #ead4c9;
+  max-width: 350px;
+}
+.training-symbol {
+  font-size: 95px;
+  color: var(--gold);
+  line-height: 1;
+}
+.training-list {
+  padding-top: 50px;
+}
+.training-list > .result-count {
+  margin-top: 25px;
+}
+.training-band {
+  display: grid;
+  grid-template-columns: 65px 1fr 30% 45px;
+  gap: 35px;
+  align-items: center;
+  padding: 45px 0;
+  border-bottom: 1px solid var(--line);
+}
+.training-index {
+  font: 52px var(--display);
+  color: var(--muted);
+  align-self: start;
+}
+.training-band h2 {
+  font-size: 56px;
+  margin: 15px 0 20px;
+  max-width: 450px;
+  transition: translate 0.4s var(--ease);
+}
+.training-band p {
+  font-size: 13px;
+  color: var(--muted);
+  max-width: 460px;
+}
+.training-band img {
+  width: 100%;
+  height: 230px;
+  transition: rotate 0.5s var(--ease);
+}
+.training-band .label {
+  font-size: 10px;
+  color: var(--muted);
+}
+.training-arrow {
+  height: 48px;
+  width: 48px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  color: var(--red);
+  transition:
+    rotate 0.5s var(--ease),
+    background 0.5s;
+}
+.training-band:nth-of-type(2) img {
+  rotate: 3deg;
+}
+.training-band:nth-of-type(3) img {
+  rotate: -3deg;
+}
+.training-band:hover img {
+  rotate: 0;
+}
+.training-band:hover h2 {
+  translate: 5px;
+}
+.training-band:hover .training-arrow {
+  rotate: 45deg;
+  background: var(--sand);
+}
+.training-list > .demo-note {
+  margin-top: 30px;
+}
+.learning-note {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px 80px;
+  margin-top: 100px;
+  align-items: center;
+}
+.learning-note h2 {
+  font-size: 57px;
+  grid-row: span 2;
+}
+.learning-note p {
+  font-size: 14px;
+  color: var(--muted);
+}
+.learning-note > .button {
+  justify-self: start;
+}
+.training-detail-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 70px;
+  align-items: center;
+  margin: 40px 0 50px;
+}
+.training-detail-hero h1 {
+  font-size: clamp(58px, 7vw, 105px);
+  line-height: 0.94;
+  margin: 24px 0 30px;
+}
+.training-detail-hero .standfirst {
+  font-size: 29px;
+  color: var(--muted);
+}
+.training-detail-hero .text-link {
+  margin-top: 30px;
+}
+.training-detail-image {
+  position: relative;
+  aspect-ratio: 4/4.6;
+  overflow: hidden;
+  background: var(--deep);
+}
+.training-detail-image > img {
+  width: 100%;
+  height: 100%;
+  opacity: 0.75;
+}
+.training-detail-image > span {
+  font: 50px/0.95 var(--display);
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  color: var(--paper);
+}
+.training-detail-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 100px;
+  margin-top: 90px;
+}
+.training-detail-layout > div > section {
+  margin-bottom: 70px;
+}
+.training-detail-layout h2 {
+  font-size: 50px;
+  margin: 20px 0 30px;
+}
+.objectives {
+  list-style: none;
+  padding: 0;
+}
+.objectives li {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 25px;
+  font-size: 14px;
+}
+.objectives li > span {
+  font: 30px/1 var(--display);
+  color: var(--red);
+}
+.course-program details {
+  border-bottom: 1px solid var(--line);
+}
+.course-program summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 0;
+  color: var(--red);
+  font-size: 15px;
+  list-style: none;
+}
+.course-program summary::-webkit-details-marker {
+  display: none;
+}
+.course-program summary > span:first-of-type {
+  font-size: 10px;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.course-program summary > span:last-child {
+  margin-left: auto;
+  font-size: 20px;
+}
+.course-program details[open] summary > span:last-child {
+  rotate: 45deg;
+}
+.course-program details p {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 0 10px 25px 85px;
+}
+@media (max-width: 1000px) {
+  .event-triptych {
+    gap: 20px;
+  }
+  .event-triptych .event-card-bottom {
+    grid-template-columns: 50px 1fr;
+    gap: 12px;
+  }
+  .event-triptych .event-card h3 {
+    font-size: 27px;
+  }
+  .event-triptych .date-block strong {
+    font-size: 45px;
+  }
+  .event-detail-layout,
+  .training-detail-layout {
+    gap: 45px;
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .registration-box {
+    padding: 25px;
+  }
+  .training-band {
+    gap: 25px;
+    grid-template-columns: 45px 1fr 25% 40px;
+  }
+  .training-band h2 {
+    font-size: 43px;
+  }
+  .training-band img {
+    height: 200px;
+  }
+  .training-band p {
+    font-size: 12px;
+  }
+  .training-detail-hero {
+    gap: 40px;
+  }
+  .learning-note {
+    gap: 35px;
+  }
+}
+@media (max-width: 650px) {
+  .events-page-heading {
+    margin: 30px 0 45px;
+  }
+  .events-page-heading h1 {
+    font-size: 68px;
+  }
+  .events-page-heading > .label {
+    font-size: 8px;
+  }
+  .events-page-heading p {
+    font-size: 12px;
+  }
+  .event-triptych {
+    grid-template-columns: 1fr 1fr;
+    gap: 23px 18px;
+    padding-top: 30px;
+    margin-bottom: 35px;
+  }
+  .event-triptych > .event-card:first-of-type {
+    grid-column: 1/-1;
+    max-width: 85%;
+    margin: auto;
+    rotate: -2deg;
+  }
+  .event-triptych > .event-card:first-of-type .event-image {
+    aspect-ratio: 1.1;
+  }
+  .event-triptych .event-card-1 {
+    translate: 0;
+  }
+  .event-triptych .event-card-2 {
+    translate: 0 25px;
+  }
+  .event-triptych .event-image {
+    aspect-ratio: 3/4;
+  }
+  .event-triptych .event-card h3 {
+    font-size: 25px;
+  }
+  .event-triptych .event-card:not(:first-of-type) .event-card-bottom {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .event-triptych .event-card:not(:first-of-type) .date-block {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+  .event-triptych .event-card:not(:first-of-type) .date-block > strong {
+    font-size: 32px;
+  }
+  .event-triptych .date-block > span {
+    font-size: 8px;
+  }
+  .event-triptych .event-card small {
+    font-size: 7px;
+  }
+  .event-triptych .event-tag {
+    font-size: 8px;
+    left: 9px;
+    top: 9px;
+    padding: 4px 8px;
+  }
+  .event-triptych .card-go {
+    width: 30px;
+    height: 30px;
+    bottom: 9px;
+    right: 9px;
+  }
+  .event-triptych .card-go svg {
+    width: 18px;
+  }
+  .events-page > .page-shell > .demo-note {
+    margin-top: 55px;
+  }
+  .agenda {
+    margin-top: 65px;
+  }
+  .agenda-title {
+    display: block;
+  }
+  .agenda-title h2 {
+    font-size: 43px;
+    max-width: 300px;
+  }
+  .agenda-title select {
+    width: 100%;
+    margin-top: 25px;
+    font-size: 11px;
+  }
+  .agenda-row {
+    grid-template-columns: 50px 1fr 20px;
+    gap: 16px;
+    padding: 25px 0;
+  }
+  .agenda-row h3 {
+    font-size: 31px;
+  }
+  .agenda-row > svg {
+    width: 20px;
+  }
+  .agenda-place {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: start;
+    font-size: 10px;
+  }
+  .agenda-place small {
+    font-size: 9px;
+  }
+  .agenda-row > .date-block {
+    grid-row: span 2;
+  }
+  .agenda-row > .date-block > strong {
+    font-size: 43px;
+  }
+  .agenda-row > .date-block > span {
+    font-size: 7px;
+  }
+  .event-invite {
+    padding-block: 65px;
+  }
+  .event-invite h2 {
+    font-size: 41px;
+  }
+  .event-invite .label {
+    font-size: 9px;
+  }
+  .event-detail-hero {
+    min-height: 500px;
+    padding: 35px 24px;
+  }
+  .event-detail-title h1 {
+    font-size: 63px;
+  }
+  .event-date-line > strong {
+    font-size: 65px;
+  }
+  .event-date-line > div {
+    font-size: 12px;
+  }
+  .event-date-line small {
+    font-size: 9px;
+  }
+  .event-detail-layout,
+  .training-detail-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 50px;
+    margin-bottom: 60px;
+  }
+  .event-detail-layout h2 {
+    font-size: 41px;
+  }
+  .event-detail-layout .standfirst {
+    font-size: 27px;
+  }
+  .event-detail-layout > div > p:not(.standfirst) {
+    font-size: 13px;
+  }
+  .program {
+    margin-top: 45px;
+  }
+  .program > div {
+    font-size: 12px;
+    padding: 19px 0;
+    grid-template-columns: 55px 1fr;
+  }
+  .registration-box {
+    position: static;
+    width: 100%;
+    padding: 28px;
+  }
+  .registration-box dd {
+    font-size: 12px;
+  }
+  .registration-box .button {
+    width: 100%;
+  }
+  .other-events h2 {
+    font-size: 42px;
+    margin-bottom: 35px;
+  }
+  .other-events-grid {
+    gap: 30px;
+    grid-template-columns: 1fr;
+  }
+  .other-events-grid .event-card-1 {
+    translate: 0;
+  }
+  .other-events-grid .event-image {
+    aspect-ratio: 1.4;
+  }
+  .training-intro .page-shell {
+    padding-bottom: 45px;
+  }
+  .training-title {
+    padding-top: 25px;
+  }
+  .training-title h1 {
+    font-size: 60px;
+    line-height: 0.98;
+    margin-top: 18px;
+  }
+  .training-title > .label {
+    font-size: 8px;
+  }
+  .training-title p {
+    font-size: 11px;
+    max-width: 240px;
+  }
+  .training-title > div {
+    gap: 18px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .training-symbol {
+    font-size: 70px;
+  }
+  .training-list {
+    padding-top: 35px;
+  }
+  .training-band {
+    grid-template-columns: 30px 1fr;
+    gap: 15px;
+    padding: 30px 0;
+    position: relative;
+  }
+  .training-band h2 {
+    font-size: 40px;
+    margin-top: 10px;
+    padding-right: 15px;
+  }
+  .training-band .label {
+    font-size: 8px;
+  }
+  .training-index {
+    font-size: 36px;
+  }
+  .training-band p {
+    font-size: 12px;
+  }
+  .training-band img {
+    grid-column: 2;
+    width: 78%;
+    height: 150px;
+  }
+  .training-arrow {
+    position: absolute;
+    bottom: 30px;
+    right: 0;
+    width: 40px;
+    height: 40px;
+  }
+  .learning-note {
+    display: block;
+    margin-top: 65px;
+  }
+  .learning-note h2 {
+    font-size: 43px;
+    margin-bottom: 25px;
+  }
+  .learning-note p {
+    font-size: 12px;
+    margin-bottom: 25px;
+  }
+  .learning-note .button {
+    font-size: 11px;
+  }
+  .training-detail-hero {
+    display: block;
+    margin-top: 25px;
+  }
+  .training-detail-hero h1 {
+    font-size: 61px;
+  }
+  .training-detail-hero .standfirst {
+    font-size: 27px;
+  }
+  .training-detail-hero .text-link {
+    font-size: 11px;
+    margin-top: 20px;
+  }
+  .training-detail-image {
+    margin-top: 35px;
+    aspect-ratio: 1.1;
+  }
+  .training-detail-image > span {
+    font-size: 45px;
+  }
+  .training-detail-layout h2 {
+    font-size: 42px;
+  }
+  .objectives li {
+    font-size: 12px;
+    gap: 18px;
+  }
+  .training-detail-layout > div > section {
+    margin-bottom: 45px;
+  }
+  .course-program summary {
+    font-size: 13px;
+    gap: 15px;
+  }
+  .course-program summary > span:first-of-type {
+    font-size: 8px;
+  }
+  .course-program details p {
+    font-size: 12px;
+    padding-left: 0;
+  }
+}

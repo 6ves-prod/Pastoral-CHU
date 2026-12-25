@@ -1,0 +1,202 @@
+/* Compact the hero and its poster as one opening chapter. */
+.hero {
+  padding: 18px var(--margin) 22px;
+}
+.hero-topline {
+  padding-top: 16px;
+  padding-bottom: 18px;
+}
+.hero-layout {
+  min-height: 430px;
+  grid-template-columns: 1.06fr 1fr;
+}
+.hero h1 {
+  font-size: clamp(70px, 7.6vw, 110px);
+}
+.hero-description {
+  margin-top: 24px;
+  gap: 20px;
+}
+.church-scene {
+  height: 425px;
+}
+.church {
+  width: 88%;
+  height: 100%;
+  max-height: 440px;
+  left: 6%;
+  bottom: 0;
+  object-fit: contain;
+  object-position: center bottom;
+}
+.arch-lines {
+  inset: 28px 12px 15px 45px;
+}
+.church-caption {
+  top: 24%;
+  right: 5%;
+}
+.church-caption em {
+  font-size: clamp(32px, 3.2vw, 46px);
+}
+.scene-star {
+  font-size: 66px;
+  right: 18px;
+  top: 0;
+}
+.scene-coordinate {
+  bottom: -8px;
+}
+.scroll-circle {
+  width: 55px;
+  height: 55px;
+  bottom: 22px;
+}
+.faith-collage {
+  padding-bottom: 28px;
+}
+.faith-board {
+  max-width: 920px;
+  container-type: inline-size;
+  grid-template-rows: repeat(8, clamp(18px, 2.25vw, 32px));
+}
+.faith-main {
+  font-size: clamp(28px, 11.4cqi, 106px);
+}
+.faith-secondary {
+  font-size: clamp(24px, 7.3cqi, 68px);
+}
+.faith-baseline {
+  max-width: 810px;
+  margin-top: 20px;
+}
+.faith-baseline p {
+  font-size: 22px;
+}
+@media (min-width: 1700px) {
+  .hero-layout {
+    max-width: 1400px;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 1000px) and (min-width: 601px) {
+  .hero-layout {
+    min-height: 370px;
+  }
+  .hero h1 {
+    font-size: 8.6vw;
+  }
+  .hero-description p {
+    font-size: 13px;
+  }
+  .church-scene {
+    height: 350px;
+    margin: 0;
+  }
+  .church {
+    max-height: 350px;
+  }
+  .church-caption {
+    top: 20%;
+    right: 0;
+  }
+  .church-caption span {
+    font-size: 8px;
+  }
+  .church-caption em {
+    font-size: 32px;
+  }
+  .scene-coordinate {
+    font-size: 8px;
+  }
+  .faith-board {
+    grid-template-rows: repeat(8, 2.7vw);
+  }
+}
+@media (max-width: 600px) {
+  .hero {
+    padding: 12px 24px 20px;
+  }
+  .hero-topline {
+    padding-top: 12px;
+    padding-bottom: 20px;
+  }
+  .hero-layout {
+    display: block;
+    min-height: 0;
+  }
+  .hero h1 {
+    font-size: 17vw;
+    line-height: 0.88;
+  }
+  .hero-description {
+    margin-top: 20px;
+    gap: 16px;
+  }
+  .hero-description p {
+    font-size: 12px;
+  }
+  .church-scene {
+    height: 235px;
+    margin: 0 0 0 25px;
+  }
+  .church {
+    width: 90%;
+    height: 100%;
+    max-height: 235px;
+    left: 0;
+    bottom: 0;
+  }
+  .arch-lines {
+    inset: 15px 8px 0 25px;
+  }
+  .church-caption {
+    top: 24%;
+    right: 0;
+  }
+  .church-caption span {
+    font-size: 7px;
+  }
+  .church-caption em {
+    font-size: 30px;
+  }
+  .scene-star {
+    font-size: 40px;
+    right: 0;
+    top: 0;
+  }
+  .scene-coordinate {
+    display: none;
+  }
+  .scroll-circle {
+    width: 42px;
+    height: 42px;
+    bottom: 0;
+    right: 0;
+  }
+  .faith-collage {
+    padding: 2px 14px 22px;
+  }
+  .faith-board {
+    grid-template-rows: repeat(8, 3.7vw);
+  }
+  .faith-main {
+    font-size: 10.8cqi;
+  }
+  .faith-secondary {
+    font-size: 7.3cqi;
+  }
+  .faith-cross {
+    gap: 5px;
+  }
+  .faith-cross svg {
+    height: 21px;
+    width: 14px;
+  }
+  .faith-baseline {
+    margin-top: 17px;
+  }
+  .faith-baseline p {
+    font-size: 18px;
+  }
+}
