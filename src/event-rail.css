@@ -1,0 +1,225 @@
+.event-rail {
+  position: relative;
+  overflow: hidden;
+  overflow-x: hidden;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  margin-top: 24px;
+  scrollbar-width: none;
+  height: 700px;
+  outline-offset: 7px;
+  contain: layout paint;
+}
+.event-rail::-webkit-scrollbar {
+  display: none;
+}
+.event-rail.is-dragging,
+.event-rail.is-dragging * {
+  cursor: grabbing !important;
+}
+.event-rail a {
+  -webkit-user-drag: none;
+}
+.event-rail:focus:not(:focus-visible) {
+  outline: 0;
+}
+.rail-slide {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--rail-big, 560px);
+  height: 100%;
+  overflow: hidden;
+  transform-origin: 0 0;
+  color: var(--red);
+  display: block;
+  touch-action: pan-y;
+}
+.rail-slide:active {
+  scale: 1;
+}
+.rail-slide:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: -4px;
+}
+.rail-visual {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: var(--rail-big, 560px);
+  height: var(--rail-image-height, 490px);
+  transform-origin: 0 0;
+  background: var(--sand);
+  overflow: hidden;
+}
+.rail-visual > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  transition: scale 0.7s var(--ease);
+}
+.rail-category {
+  position: absolute;
+  left: 17px;
+  top: 17px;
+  background: var(--paper);
+  font-size: 10px;
+  padding: 7px 12px;
+  color: var(--red);
+}
+.rail-open {
+  position: absolute;
+  right: 17px;
+  bottom: 17px;
+  background: var(--paper);
+  color: var(--red);
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-content: center;
+  transition: translate 0.4s var(--ease);
+}
+.rail-meta {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--rail-small, 340px);
+  transform-origin: 0 0;
+  padding-right: 9px;
+}
+.rail-date {
+  font-size: 11px;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+  color: var(--red);
+  display: block;
+}
+.rail-date > i {
+  font-style: normal;
+  font-size: 8px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+.rail-meta h3 {
+  font-size: clamp(31px, 3vw, 45px);
+  margin: 13px 0 12px;
+  line-height: 0.99;
+  letter-spacing: -0.04em;
+}
+.rail-place {
+  font-size: 11px;
+  color: var(--muted);
+}
+.rail-bottom {
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  color: var(--red);
+}
+.rail-gesture {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 9px;
+  letter-spacing: 0.11em;
+}
+.rail-gesture > i {
+  font-style: normal;
+  font-size: 29px;
+  line-height: 1;
+}
+.rail-fraction {
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  margin-left: 15px;
+  padding-left: 25px;
+  border-left: 1px solid var(--line);
+}
+@media (hover: hover) {
+  .rail-slide:hover .rail-visual > img {
+    scale: 1.035;
+  }
+  .rail-slide:hover .rail-open {
+    translate: 3px -3px;
+  }
+}
+.rail-slide:focus-visible .rail-open {
+  translate: 3px -3px;
+}
+@media (max-width: 850px) {
+  .rail-meta h3 {
+    font-size: 34px;
+  }
+  .rail-meta {
+    padding-right: 5px;
+  }
+  .rail-date {
+    font-size: 10px;
+  }
+  .rail-date > i {
+    display: block;
+    font-size: 7px;
+  }
+  .rail-place {
+    font-size: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .event-rail {
+    margin-top: 15px;
+  }
+  .rail-meta h3 {
+    font-size: 29px;
+    line-height: 1.02;
+    margin: 10px 0;
+  }
+  .rail-date {
+    font-size: 9px;
+    letter-spacing: 0.04em;
+  }
+  .rail-date > i {
+    font-size: 6px;
+    margin-top: 5px;
+  }
+  .rail-place {
+    font-size: 9px;
+  }
+  .rail-category {
+    left: 12px;
+    top: 12px;
+    font-size: 8px;
+    padding: 6px 9px;
+  }
+  .rail-open {
+    width: 36px;
+    height: 36px;
+    right: 12px;
+    bottom: 12px;
+  }
+  .rail-open svg {
+    width: 19px;
+  }
+  .rail-bottom {
+    align-items: flex-start;
+    gap: 20px;
+    flex-direction: column;
+    padding-top: 20px;
+  }
+  .rail-gesture {
+    font-size: 8px;
+    gap: 12px;
+  }
+  .rail-fraction {
+    margin-left: 12px;
+    font-size: 9px;
+  }
+  .rail-bottom .text-link {
+    font-size: 12px;
+  }
+}

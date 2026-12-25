@@ -1,0 +1,241 @@
+/* Westbourne-inspired constellation: type at the centre, five living images around it. */
+.events-orbit {
+  position: relative;
+  min-height: 740px;
+  height: clamp(720px, calc(100svh - 150px), 860px);
+  max-width: 1680px;
+  margin: 0 auto 30px;
+  background: var(--paper);
+  isolation: isolate;
+}
+.orbit-copy {
+  position: relative;
+  z-index: 2;
+  width: 38%;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 55px;
+}
+.orbit-copy > .label {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.orbit-copy h1 {
+  font-size: clamp(65px, 6.8vw, 102px);
+  line-height: 0.96;
+  letter-spacing: -0.047em;
+  margin: 25px -12% 24px;
+  color: var(--red);
+}
+.orbit-copy h1 em {
+  font-weight: 500;
+}
+.orbit-copy p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.orbit-agenda-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0 9px;
+  font-size: 12px;
+  margin-top: 14px;
+}
+.orbit-agenda-link svg {
+  transition: translate 0.35s var(--ease);
+}
+.orbit-agenda-link:hover svg,
+.orbit-agenda-link:focus-visible svg {
+  translate: 3px -3px;
+}
+.orbit-card {
+  position: absolute;
+  display: block;
+  z-index: 3;
+  perspective: 1000px;
+  outline-offset: 7px;
+}
+.orbit-parallax,
+.orbit-tilt {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.orbit-parallax {
+  transform-style: preserve-3d;
+}
+.orbit-tilt {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  background: var(--sand);
+}
+.orbit-tilt > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.orbit-card-1 {
+  left: 3%;
+  top: 10%;
+  width: 17%;
+  height: 26%;
+}
+.orbit-card-2 {
+  left: 15%;
+  top: 38%;
+  width: 14%;
+  height: 22%;
+}
+.orbit-card-3 {
+  left: 2%;
+  top: 67%;
+  width: 18%;
+  height: 25%;
+}
+.orbit-card-4 {
+  right: 7%;
+  top: 11%;
+  width: 20%;
+  height: 30%;
+}
+.orbit-card-5 {
+  right: 3%;
+  top: 63%;
+  width: 21%;
+  height: 27%;
+}
+.orbit-card-4 img {
+  object-position: 55% center;
+}
+#agenda {
+  scroll-margin-top: 110px;
+}
+.events-page > .page-shell:first-child {
+  padding-bottom: 0;
+}
+@media (min-width: 1700px) {
+  .orbit-copy h1 {
+    font-size: 108px;
+  }
+}
+@media (max-width: 1100px) and (min-width: 801px) {
+  .events-orbit {
+    height: 720px;
+    min-height: 720px;
+  }
+  .orbit-copy {
+    width: 40%;
+    padding-top: 65px;
+  }
+  .orbit-copy h1 {
+    font-size: 7vw;
+  }
+  .orbit-copy > .label {
+    font-size: 9px;
+  }
+  .orbit-card-2 {
+    left: 12%;
+    width: 16%;
+  }
+}
+@media (max-width: 800px) {
+  .events-orbit {
+    min-height: 0;
+    height: auto;
+    padding: 22px 24px 36px;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .orbit-copy {
+    width: auto;
+    grid-column: 1/-1;
+    grid-row: 2;
+    padding: 16px 0 24px;
+    max-width: 560px;
+  }
+  .orbit-copy h1 {
+    font-size: clamp(66px, 9.5vw, 85px);
+    line-height: 0.95;
+    margin: 20px 0;
+  }
+  .orbit-copy h1 br:nth-of-type(1),
+  .orbit-copy h1 br:nth-of-type(3) {
+    display: none;
+  }
+  .orbit-copy > .label {
+    font-size: 10px;
+  }
+  .orbit-copy p {
+    font-size: 13px;
+  }
+  .orbit-card {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4/4.5;
+    align-self: center;
+  }
+  .orbit-card-1,
+  .orbit-card-2,
+  .orbit-card-3 {
+    grid-row: 1;
+  }
+  .orbit-card-1 {
+    grid-column: 1/3;
+    translate: 0 8px;
+  }
+  .orbit-card-2 {
+    grid-column: 3/5;
+    aspect-ratio: 4/3.5;
+    translate: 0 -6px;
+  }
+  .orbit-card-3 {
+    grid-column: 5/7;
+    aspect-ratio: 4/4.1;
+    translate: 0 11px;
+  }
+  .orbit-card-4,
+  .orbit-card-5 {
+    grid-row: 3;
+  }
+  .orbit-card-4 {
+    grid-column: 2/4;
+  }
+  .orbit-card-5 {
+    grid-column: 4/6;
+    aspect-ratio: 4/3.7;
+    translate: 0 12px;
+  }
+}
+@media (max-width: 480px) {
+  .events-orbit {
+    padding: 18px 20px 26px;
+    gap: 9px;
+  }
+  .orbit-copy {
+    padding-top: 16px;
+    padding-bottom: 17px;
+  }
+  .orbit-copy h1 {
+    font-size: 16vw;
+  }
+  .orbit-copy > .label {
+    font-size: 9px;
+    letter-spacing: 0.07em;
+  }
+  .orbit-copy p {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orbit-card,
+  .orbit-parallax,
+  .orbit-tilt {
+    transform: none !important;
+  }
+}

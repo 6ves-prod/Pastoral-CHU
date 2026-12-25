@@ -1,0 +1,20 @@
+[
+  {
+    "asset": "amitie-640.webp",
+    "url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=640&q=85",
+    "source": "Unsplash, illustration de démonstration, ne représente pas la pastorale",
+    "size": [
+      640,
+      360
+    ]
+  },
+  {
+    "asset": "partage-640.webp",
+    "url": "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=640&q=85",
+    "source": "Unsplash, illustration de démonstration, ne représente pas la pastorale",
+    "size": [
+      640,
+      428
+    ]
+  }
+]
